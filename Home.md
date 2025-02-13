@@ -36,23 +36,29 @@ To measure the equivalent resistance we placed the DMM in terminal X of R1 and t
 To measure the capacitance of the capacitor we used the DMM in mode X.
 
 # Test Results
-1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
+1. The results obtained for Part 1, Step 1 of this lab are shown in the table below.
 
-**Table 1: Verified Resistance Values**
-|Resistor Number|Expected Resistance (k&Omega;)|Measured Resistance (k&Omega;)|
-|----------|----------|----------|
-|Resistor 1|1|0.983|
-|Resistor 2|2.2|2.18|
-|Resistor 3|5.1|5.025|
-
-2. The results obtained for Objective 2, Part 1 of this lab are shown in the table below.
-
-**Table 2: Voltage Drop Across Resistors**
-|Resistance (k&Omega;)|Measured Voltage Drop (V)|
+**Table 1: Real values of the resistors**
+|Resistor (nominal value, &Omega;)|Actual Value (&Omega;)|
 |----------|----------|
-|1|1.200|
-|2.2|2.660|
-|5.1|6.138|
+|270|270.1|
+|1k|0.991k|
+|2.2|2.9|
+
+2. The results obtained for Part 1, Step 2 of this lab are shown in the table below.
+
+**Table 2: Measurements in a circuit with an LED directly connected to a switch**
+|Test Point|Voltage (Switch On)|Voltage (Switch Off)
+|----------|----------|----------|
+|T1|1.848|4.998|
+|T2|0.001|3.707|
+| | | |
+|Component|Voltage Across (Switch On)|Voltage Across (Switch Off)
+|R1|3.141|0.000|
+|LED1|1.848|0.035|
+|S1|0.000|0.000|
+| |Current through (Switch On)|Current through (Switch Off)|
+|LED1|11.6mA|0.01mA|
 
 # Discussion
 Answer every lab question in this section. You should do it within a written paragraph like the next one.
