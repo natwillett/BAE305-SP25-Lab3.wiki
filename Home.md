@@ -54,10 +54,12 @@ To measure the capacitance of the capacitor we used the DMM in mode X.
 |T2|0.001|3.707|
 | | | |
 |Component|Voltage Across (Switch On)|Voltage Across (Switch Off)
+|----------|----------|----------|
 |R1|3.141|0.000|
 |LED1|1.848|0.035|
 |S1|0.000|0.000|
 | |Current through (Switch On)|Current through (Switch Off)|
+|----------|----------|----------|
 |LED1|11.6mA|0.01mA|
 
 # Discussion
