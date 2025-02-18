@@ -18,8 +18,12 @@ The goal of this lab was to learn how to use diodes, LEDs, and transistors in ba
 4. Next, we used the Fluke DMM to measure the voltage across each component: the resistor, the LED, and the switch. We measured these voltages when the switch was in the on and off position.
 
 5. We then used the Fluke DMM to measure the current flowing through the LED.
-
-Figure 1: Diagram of Circuit 1
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-3/blob/main/Figure%21.png">
+</p>
+<p align="center">
+  <em>Figure 1: Diagram of Circuit 1</em>
+</p>
 
 Figure 2: Circuit 1 constructed on a breadboard
 
