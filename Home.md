@@ -19,7 +19,7 @@ The goal of this lab was to learn how to use diodes, LEDs, and transistors in ba
 
 5. We then used the Fluke DMM to measure the current flowing through the LED.
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-3/blob/main/Figure%21.png">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%201.png">
 </p>
 <p align="center">
   <em>Figure 1: Diagram of Circuit 1</em>
