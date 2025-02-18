@@ -74,10 +74,24 @@ Figure 8: Circuit 4 constructed on a breadboard
 4. Power Supply
 
 # Test Procedures
-1.This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results?
+1. To measure the resistance of each of the resistors, we used the Fluke DMM (digital multimeter). You first ensure that the ends of the DMM wires are connected to the Voltage/Resistance port that is denoted with a V and &Omega;. Then you turn the knob to the one labeled with a &Omega;. Next, you connect the leads of the Fluke DMM to the leads of the resistor. Finally, you read the output on the Fluke DMM screen.
 
-To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-To measure the capacitance of the capacitor we used the DMM in mode X.
+Figure 9: Measuring resistance. Note that the resistor does not need to be placed in the breadboard for measurement.
+
+2. To measure the voltage drop at testing points with respect to ground, you first connected the Fluke DMM’s wires to the Voltage/Resistance port. Then you turn the knob to measure DC Voltage. Then, you connect one end of a Fluke DMM wire to the ground wire in the circuit. Next, you place the other Fluke DMM wire on the testing location. Finally, you read the output on the Fluke DMM screen.
+
+Figure 10: Measuring voltage at a testing point.
+
+3. To measure the voltage across individual components, you simply ensure that the Fluke DMM is connected to the Voltage/Resistance port. Next, you turn the knob to measure DC Voltage. Then, you connect the ends of the Fluke DMM wires to each side of the component you are measuring. Finally, you read the output on the Fluke DMM screen.
+
+Figure 11: Measuring the voltage across a resistor
+
+4. To measure the current using a Fluke DMM, you first ensure that the Fluke DMM wires are connected to the current port, denoted with milliamps and microamps. Then you turn the knob to the position labeled “mA”. Then, you click the yellow button to measure direct current instead of alternating current. Next, you must interrupt the current in the circuit by removing the end of a component and the end of the element next to it. Then, you connect one end of a Fluke DMM wire to a removed component end and connect the other wire to the other removed end. Finally, you read the output on the Fluke DMM screen.
+
+Figure 12: Measuring the current in the LED.
+
+5. Current gain refers to the ability of the transistor to amplify current. To calculate the gain, we divided the current through the collector of the transistor by the current flowing through the base of the transistor.
+
 
 # Test Results
 1. The results obtained for Part 1, Step 1 of this lab are shown in the table below.
