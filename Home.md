@@ -106,7 +106,7 @@ The goal of this lab was to learn how to use diodes, LEDs, and transistors in ba
 1. To measure the resistance of each of the resistors, we used the Fluke DMM (digital multimeter). You first ensure that the ends of the DMM wires are connected to the Voltage/Resistance port that is denoted with a V and &Omega;. Then you turn the knob to the one labeled with a &Omega;. Next, you connect the leads of the Fluke DMM to the leads of the resistor. Finally, you read the output on the Fluke DMM screen.
 
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%209.png">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%209.jpg">
 </p>
 <p align="center">
   <em>Figure 9: Measuring resistance. Note that the resistor does not need to be placed in the breadboard for measurement.</em>
@@ -114,15 +114,30 @@ The goal of this lab was to learn how to use diodes, LEDs, and transistors in ba
 
 2. To measure the voltage drop at testing points with respect to ground, you first connected the Fluke DMM’s wires to the Voltage/Resistance port. Then you turn the knob to measure DC Voltage. Then, you connect one end of a Fluke DMM wire to the ground wire in the circuit. Next, you place the other Fluke DMM wire on the testing location. Finally, you read the output on the Fluke DMM screen.
 
-Figure 10: Measuring voltage at a testing point.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2010.jpg">
+</p>
+<p align="center">
+  <em>Figure 10: Measuring voltage at a testing point.</em>
+</p>
 
 3. To measure the voltage across individual components, you simply ensure that the Fluke DMM is connected to the Voltage/Resistance port. Next, you turn the knob to measure DC Voltage. Then, you connect the ends of the Fluke DMM wires to each side of the component you are measuring. Finally, you read the output on the Fluke DMM screen.
 
-Figure 11: Measuring the voltage across a resistor
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2011.jpg">
+</p>
+<p align="center">
+  <em>Figure 11: Measuring the voltage across a resistor</em>
+</p>
 
 4. To measure the current using a Fluke DMM, you first ensure that the Fluke DMM wires are connected to the current port, denoted with milliamps and microamps. Then you turn the knob to the position labeled “mA”. Then, you click the yellow button to measure direct current instead of alternating current. Next, you must interrupt the current in the circuit by removing the end of a component and the end of the element next to it. Then, you connect one end of a Fluke DMM wire to a removed component end and connect the other wire to the other removed end. Finally, you read the output on the Fluke DMM screen.
 
-Figure 12: Measuring the current in the LED.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2012.jpg">
+</p>
+<p align="center">
+  <em>Figure 12: Measuring the current in the LED.</em>
+</p>
 
 5. Current gain refers to the ability of the transistor to amplify current. To calculate the gain, we divided the current through the collector of the transistor by the current flowing through the base of the transistor.
 
@@ -214,9 +229,72 @@ We found that the current through the LED was almost the exact same in circuits 
 
 In circuit 2, the voltage drop (V<sub>CE</sub>) across the transistor when the LED is on was 1.847 V. Since this voltage is higher than the maximum voltage mentioned, this would mean we are operating not fully in the saturated region, but likely in a transition state or active region. Therefore, the transistor is not acting as a full switch, like it’s partially on. A graph of these regions is shown below. When a transistor fully enters saturation, it should fully turn on, meaning V<sub>CE</sub> drops to a small value and large current flows. Before 1.8 V, no current flows, and after you have enormous current. For diodes, if you don’t overcome that voltage then you will have no current. A graph showing these regions is shown below. 
 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2013.png">
+</p>
+<p align="center">
+  <em>Figure 13: Graph showing saturation versus active region</em>
+</p>
+
 For circuit 3, we created graphs to show the relationships between I<sub>B</sub>, I<sub>C</sub>, Gain, and V<sub>CE</sub> versus the various input voltages. For some graphs the Dim LED point was omitted from the graph so the trendline could be better represented. These omitted values are still reported in Table 4. 
 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2014.png">
+</p>
+<p align="center">
+  <em>Figure 14: I<sub>B</sub> vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2015.png">
+</p>
+<p align="center">
+  <em>Figure 15: I<sub>C</sub> vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2016.png">
+</p>
+<p align="center">
+  <em>Figure 16: Gain vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2017.png">
+</p>
+<p align="center">
+  <em>Figure 17: V<sub>CE</sub> vs. Input Voltage</em>
+</p>
+
 For circuit 4, we created graphs to show the relationships between I<sub>B</sub>, I<sub>C</sub>, Gain, and V<sub>CE</sub> versus the various input voltages. For some graphs the Slow Motor point was omitted from the graph so the trendline could be better represented. These omitted values are still reported in Table 5.
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2018.png">
+</p>
+<p align="center">
+  <em>Figure 18: I<sub>B</sub> vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2019.png">
+</p>
+<p align="center">
+  <em>Figure 19: I<sub>C</sub> vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2020.png">
+</p>
+<p align="center">
+  <em>Figure 20: Gain vs. Input Voltage</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%2021.png">
+</p>
+<p align="center">
+  <em>Figure 21: V<sub>CE</sub> vs. Input Voltage</em>
+</p>
 
 The voltage drop across the transistor when the motor is in the fast setting was measured to be 0.134 V. This is greater than circuit 3 that drove the LED, where V<sub>CE</sub> was measured to be 0.022 V. This is due to the differences in load current and saturation characteristics of the transistor. In both, the transistor is operating in the saturation region, but the LED circuit draws very little current, while the motor draws much more. In the LED circuit, since the transistor is only conducting a small current, the saturation voltage is minimal (0.022 V). With the motor's higher collector current, the transistor’ saturation voltage increases, resulting in a higher V<sub>CE</sub> (0.134 V).
 
