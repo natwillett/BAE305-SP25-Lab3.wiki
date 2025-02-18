@@ -25,7 +25,12 @@ The goal of this lab was to learn how to use diodes, LEDs, and transistors in ba
   <em>Figure 1: Diagram of Circuit 1</em>
 </p>
 
-Figure 2: Circuit 1 constructed on a breadboard
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%202.png">
+</p>
+<p align="center">
+  <em>Figure 2: Circuit 1 constructed on a breadboard</em>
+</p>
 
 6. The second circuit in this lab implemented a transistor, LED, switch, a 270 &Omega; resistor, and 1 k&Omega; resistor. The first pin on the transistor is the emitter, the second is the base, and the third is the collector. We constructed our circuit based on the diagram in Figure 3. The completed circuit on a breadboard is shown in Figure 4.
 
@@ -35,9 +40,19 @@ Figure 2: Circuit 1 constructed on a breadboard
 
 9. We then used the Fluke DMM to measure the current flowing through the LED and resistor 2 (labeled in Figure 3).
 
-Figure 3: Diagram of Circuit 2
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%203.png">
+</p>
+<p align="center">
+  <em>Figure 3: Diagram of Circuit 2</em>
+</p>
 
-Figure 4: Circuit 2 constructed on a breadboard
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%204.png">
+</p>
+<p align="center">
+  <em>Figure 4: Circuit 2 constructed on a breadboard</em>
+</p>
 
 10. The third circuit we constructed in this lab required us to replace the switch in our previous circuit with a potentiometer, which is simply a variable resistor. To do this, we simply removed the wire we were using as our switch from the bread board and inserted the variable resistor. The circuit diagram we used to build our circuit is shown in Figure 5 and the completed circuit is shown in Figure 6.
 
@@ -47,9 +62,19 @@ Figure 4: Circuit 2 constructed on a breadboard
 
 13. We then measured the current through the LED and the 1 k&Omega resistor. This allowed us to calculate the gain.
 
-Figure 5: Diagram of Circuit 3
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%205.png">
+</p>
+<p align="center">
+  <em>Figure 5: Diagram of Circuit 3</em>
+</p>
 
-Figure 6: Shows the configuration of Circuit 3
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%206.png">
+</p>
+<p align="center">
+  <em>Figure 6: Shows the configuration of Circuit 3</em>
+</p>
 
 14. The final circuit in this lab required us to build a circuit with a motor. To construct this circuit we used the diagram in Figure 7. The completed circuit is shown in Figure 8. 
 
@@ -59,16 +84,18 @@ Figure 6: Shows the configuration of Circuit 3
 
 17. We then measured the current through the LED and the 1 k&Omega resistor. This allowed us to calculate the gain. Gain is a measure of the amplification capability in a transistor.
 
-
-Figure 7: Diagram of Circuit 4
-
-Figure 8: Circuit 4 constructed on a breadboard
-
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Circuit%201.png">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%207.png">
 </p>
 <p align="center">
-  <em>Figure 1: Circuit Diagram for Objective 1 Circuit</em>
+  <em>Figure 7: Diagram of Circuit 4</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%208.png">
+</p>
+<p align="center">
+  <em>Figure 8: Circuit 4 constructed on a breadboard</em>
 </p>
 
 # Test Equipment
@@ -78,7 +105,12 @@ Figure 8: Circuit 4 constructed on a breadboard
 # Test Procedures
 1. To measure the resistance of each of the resistors, we used the Fluke DMM (digital multimeter). You first ensure that the ends of the DMM wires are connected to the Voltage/Resistance port that is denoted with a V and &Omega;. Then you turn the knob to the one labeled with a &Omega;. Next, you connect the leads of the Fluke DMM to the leads of the resistor. Finally, you read the output on the Fluke DMM screen.
 
-Figure 9: Measuring resistance. Note that the resistor does not need to be placed in the breadboard for measurement.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Figure%209.png">
+</p>
+<p align="center">
+  <em>Figure 9: Measuring resistance. Note that the resistor does not need to be placed in the breadboard for measurement.</em>
+</p>
 
 2. To measure the voltage drop at testing points with respect to ground, you first connected the Fluke DMM’s wires to the Voltage/Resistance port. Then you turn the knob to measure DC Voltage. Then, you connect one end of a Fluke DMM wire to the ground wire in the circuit. Next, you place the other Fluke DMM wire on the testing location. Finally, you read the output on the Fluke DMM screen.
 
